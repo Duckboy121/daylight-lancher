@@ -6,6 +6,34 @@ browsing, and a built-in client with its own title screen, modules and in-game m
 **[Download the latest release](https://github.com/Duckboy121/daylight-lancher/releases/latest)** ·
 [Discord](https://discord.gg/rFpKKBnXvw) · [Report a problem](https://github.com/Duckboy121/daylight-lancher/issues)
 
+## What's new in 4.2
+
+- **The full Daylight client on Minecraft 1.21.6 to 1.21.11:** the new title screen,
+  click GUI, Quick Swap, smooth font and every module. Adding mods moves an instance onto
+  Fabric automatically.
+- **New PvP modules:** Toggle Sneak, Low Fire, Low Shield, Block Outline colour, Hit
+  Color, Motion Blur and Zoom (scroll to zoom further; your FOV setting never changes).
+- **Capes:** wear one of six Daylight capes, or your own PNG. Capes are local: only you
+  see them, nothing is uploaded.
+- **Crash helper:** when Minecraft crashes, Daylight says which mod most likely caused it
+  and offers to turn that mod off.
+- **Performance preset:** one click picks Low-end, Balanced or High settings for your PC.
+- **Mod profiles:** save which mods are on as a profile ("PvP", "Survival"...) and
+  switch in one click, in the launcher or in game.
+- **Linux:** the launcher now updates itself (from 4.2 on).
+- **The new Daylight logo**, plus many fixes (Combo Counter, Jump Reset, Reach Display,
+  nametags, brightness and FPS settings getting saved wrong, and more).
+
+Daylight supports Minecraft 1.19 and newer.
+
+Full notes: see `WHATS-NEW-4.2.0.txt` in the release.
+
+## What's new in 4.1.6
+
+- **Freelook works again.** Hold Left Alt and the camera follows your mouse while your
+  player keeps facing the same way. In first person it switches to third person (like F5)
+  while you hold it.
+
 ## What's new in 4.1.5
 
 ### New title screen (Minecraft 1.21.11)
@@ -49,7 +77,7 @@ Full notes: see `WHATS-NEW-4.1.5.txt` in the release.
 ## Download and install
 
 ### Windows
-1. Download `Daylight-Setup-4.1.5.exe` from
+1. Download `Daylight-Setup-4.2.0.exe` from
    [Releases](https://github.com/Duckboy121/daylight-lancher/releases/latest).
 2. Run it. It installs over an existing Daylight and keeps your instances. Back up
    important worlds first, just in case.
@@ -59,30 +87,33 @@ Full notes: see `WHATS-NEW-4.1.5.txt` in the release.
 Windows installs of Daylight check this repository for updates and offer to install them.
 
 ### Linux (x64)
-Download `Daylight-4.1.5-linux-x64.tar.gz`, extract it, then in a terminal inside the folder:
+Download `Daylight-4.2.0-linux-x64.tar.gz`, then in a terminal:
 
 ```bash
-chmod +x daylight
-./daylight
+tar -xzf Daylight-4.2.0-linux-x64.tar.gz
+cd daylight-launcher-4.2.0
+./daylight-launcher
 ```
 
-This portable build is for Intel/AMD 64-bit Linux, not ARM. Linux updates are manual.
+This portable build is for Intel/AMD 64-bit Linux, not ARM. From 4.2 on it updates
+itself; copies older than 4.2 need this one manual download.
 
 ### Check your download
 Each release includes `SHA256SUMS.txt`. On Windows (PowerShell):
 
 ```powershell
-Get-FileHash .\Daylight-Setup-4.1.5.exe -Algorithm SHA256
+Get-FileHash .\Daylight-Setup-4.2.0.exe -Algorithm SHA256
 ```
 
 On Linux: `sha256sum -c SHA256SUMS.txt`
 
 ## Supported versions
 
-- **Minecraft 1.21.11:** the full built-in Daylight client (new title screen, click GUI,
-  Quick Swap, live mod switching and adding, account switcher).
-- **Other versions (1.18 to 26.x):** the Daylight mod with modules and HUD editing
-  (Right Shift). These still use the older menus.
+- **Minecraft 1.21.6 to 1.21.11:** the full built-in Daylight client (new title screen,
+  click GUI, Quick Swap, account switcher). Switching and adding mods live, without a
+  restart, works on 1.21.11; on the others Quick Swap applies changes on the next start.
+- **Other versions (1.19 to 1.21.5, and 26.x):** the Daylight mod with modules and HUD
+  editing (Right Shift). These still use the older menus.
 
 ## Privacy and safety
 
