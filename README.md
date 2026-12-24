@@ -6,6 +6,13 @@ browsing, and a built-in client with its own title screen, modules and in-game m
 **[Download the latest release](https://github.com/Duckboy121/daylight-lancher/releases/latest)** ·
 [Discord](https://discord.gg/rFpKKBnXvw) · [Report a problem](https://github.com/Duckboy121/daylight-lancher/issues)
 
+## What's new in 4.2.2
+
+- **3D skin viewer** in the launcher's Wardrobe: drag your player to turn it, pick a
+  pose, and try on capes and all 18 auras with one click.
+- Skins you choose get the right arm size automatically, and old 64x32 skins show
+  correctly.
+
 ## What's new in 4.2
 
 - **The full Daylight client on Minecraft 1.21.6 to 1.21.11:** the new title screen,
@@ -77,7 +84,7 @@ Full notes: see `WHATS-NEW-4.1.5.txt` in the release.
 ## Download and install
 
 ### Windows
-1. Download `Daylight-Setup-4.2.0.exe` from
+1. Download `Daylight-Setup-4.2.2.exe` from
    [Releases](https://github.com/Duckboy121/daylight-lancher/releases/latest).
 2. Run it. It installs over an existing Daylight and keeps your instances. Back up
    important worlds first, just in case.
@@ -87,11 +94,11 @@ Full notes: see `WHATS-NEW-4.1.5.txt` in the release.
 Windows installs of Daylight check this repository for updates and offer to install them.
 
 ### Linux (x64)
-Download `Daylight-4.2.0-linux-x64.tar.gz`, then in a terminal:
+Download `Daylight-4.2.2-linux-x64.tar.gz`, then in a terminal:
 
 ```bash
-tar -xzf Daylight-4.2.0-linux-x64.tar.gz
-cd daylight-launcher-4.2.0
+tar -xzf Daylight-4.2.2-linux-x64.tar.gz
+cd daylight-launcher-4.2.2
 ./daylight-launcher
 ```
 
@@ -102,7 +109,7 @@ itself; copies older than 4.2 need this one manual download.
 Each release includes `SHA256SUMS.txt`. On Windows (PowerShell):
 
 ```powershell
-Get-FileHash .\Daylight-Setup-4.2.0.exe -Algorithm SHA256
+Get-FileHash .\Daylight-Setup-4.2.2.exe -Algorithm SHA256
 ```
 
 On Linux: `sha256sum -c SHA256SUMS.txt`
@@ -120,10 +127,5 @@ On Linux: `sha256sum -c SHA256SUMS.txt`
 - Sign-in uses Microsoft's own login. Daylight never sees your password.
 - Account tokens stay in the launcher. The game asks the launcher for them over a local,
   per-session channel that only works on your own PC.
-- Never post account tokens, session secrets or log files with private details in issues.
-
-## Reporting problems
-
-Open an [issue](https://github.com/Duckboy121/daylight-lancher/issues) with your OS,
-Minecraft version, loader and the relevant part of the logs (in the instance's `logs`
-folder). Remove anything private first.
+- Never post account tokens, session secrets or log files with
+- 
